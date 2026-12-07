@@ -2035,3 +2035,8 @@ if(document.fonts&&document.fonts.load){document.fonts.load('12px "Press Start 2
 window.__tm={app,S,get V(){return V;},FX,createSim,simStep,botInput,buildSnap};
 })();
 </script>
+<link rel="manifest" href="./manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
+</script>
